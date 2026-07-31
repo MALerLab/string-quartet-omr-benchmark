@@ -1,6 +1,6 @@
 # String Quartet OMR Benchmark
 
-> 🚧 **DRAFT** — This README is a work-in-progress umbrella page for a not-yet-published release. Authors, venue, year, all links (paper PDF, arXiv, Zenodo DOI, Hugging Face dataset), exact dataset counts, and every result number are **placeholders** marked `<!-- TODO -->` until the paper is finalized. Do not cite or rely on anything here yet. A future tagged release of this umbrella repo will pin exact commits (and add git submodules for the component repos) so the release is fully reproducible byte-for-byte.
+> 🚧 **DRAFT** — This README is a work-in-progress umbrella page for a not-yet-published release. All links (paper PDF, arXiv, Zenodo DOI, Hugging Face dataset), exact dataset counts, and every result number are **placeholders** marked `<!-- TODO -->` until the paper is finalized. Do not cite or rely on anything here yet. A future tagged release of this umbrella repo will pin exact commits (and add git submodules for the component repos) so the release is fully reproducible byte-for-byte.
 
 <!--
 TODO: badges -- uncomment once the paper PDF, arXiv, Zenodo, and Hugging Face links exist.
@@ -13,9 +13,8 @@ Left commented out (rather than removed) so they can be restored by just deletin
 -->
 
 **A Dataset and Benchmark for Optical Music Recognition of String Quartet Scores**
-<!-- TODO: authors -->
-<!-- TODO: venue -->
-<!-- TODO: year -->
+Dongmin Kim, Brian Liu, Jose J. Valero-Mas, Dasaem Jeong
+27th International Society for Music Information Retrieval Conference (ISMIR), 2026
 MALer Lab, Sogang University
 
 This release introduces **OSSQ** (Open Score String Quartets), a dataset of string quartet movement scores with paired synthetic and scanned images and multiple symbolic-music target formats, together with a benchmark suite that evaluates several optical music recognition (OMR) architectures — including a hybrid SMT/Zeus encoder-decoder family and the LEGATO baseline — on transcribing these scores, measured with the OMR-NED metric. This repository is the entry point that explains what was released and links out to the four component repositories that hold the actual code and data history.
@@ -137,15 +136,12 @@ Evaluation metric: **OMR-NED** (OMR Normalized Edit Distance).
 
 ## Citation
 
-<!-- TODO: replace with final citation once the paper is published -->
-
 ```bibtex
-@inproceedings{TODO_ourpaper,
-  title     = {A Dataset and Benchmark for Optical Music Recognition of String Quartet Scores},
-  author    = {TODO},
-  booktitle = {TODO},
-  year      = {TODO},
-  note      = {TODO: arXiv/DOI/URL}
+@inproceedings{Kim2026sqomrbench,
+    title     = {A Dataset and Benchmark for Optical Music Recognition of String Quartet Scores},
+    author    = {Dongmin Kim and Brian Liu and Jose J. Valero-Mas and Dasaem Jeong},
+    year      = 2026,
+    booktitle = {Proceedings of the 27th International Society for Music Information Retrieval Conference (ISMIR)},
 }
 ```
 
