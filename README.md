@@ -1,6 +1,6 @@
 # String Quartet OMR Benchmark
 
-> 🚧 **DRAFT** — This README is a work-in-progress umbrella page for a not-yet-published release. Authors, venue, year, all links (paper PDF, arXiv, Zenodo DOI, Hugging Face dataset), exact dataset counts, and every result number are **placeholders** marked `<!-- TODO -->` until the paper is finalized. Do not cite or rely on anything here yet.
+> 🚧 **DRAFT** — This README is a work-in-progress umbrella page for a not-yet-published release. Authors, venue, year, all links (paper PDF, arXiv, Zenodo DOI, Hugging Face dataset), exact dataset counts, and every result number are **placeholders** marked `<!-- TODO -->` until the paper is finalized. Do not cite or rely on anything here yet. A future tagged release of this umbrella repo will pin exact commits (and add git submodules for the component repos) so the release is fully reproducible byte-for-byte.
 
 <!--
 TODO: badges -- uncomment once the paper PDF, arXiv, Zenodo, and Hugging Face links exist.
@@ -22,14 +22,14 @@ This release introduces **OSSQ** (Open Score String Quartets), a dataset of stri
 
 ## What's in this release
 
-| Repo | Role | Release ref | License |
-|---|---|---|---|
-| [MALerLab/ossq-omr](https://github.com/MALerLab/ossq-omr) | OSSQ dataset: auditable MuseScore annotation history in git; bulk derived artifacts distributed via Zenodo + Hugging Face | branch `ossq-v2.4.0` (dataset build v2.4.1) | CC0 1.0 (data) |
-| [MALerLab/omr-data-preprocessor](https://github.com/MALerLab/omr-data-preprocessor) | `omrdp` preprocessing pipeline: MuseScore → MusicXML → LMXE/PLMXE/RLMXE/KRN/EKRN/ABC/EABC, alignment, segmentation, rendering | branch `ossq-v2.4.0` | MIT |
-| [MALerLab/sqomr](https://github.com/MALerLab/sqomr) | Model training + evaluation experiments (the benchmark itself) | branch `omr-dev` | MIT |
-| [MALerLab/lmxe](https://github.com/MALerLab/lmxe) | LMXE symbolic format library (derived from [OMR-Research/lmx](https://github.com/OMR-Research/lmx), © 2024 Jiří Mayer) | branch `v0.2.0` | MIT |
+| Repo | Role | License |
+|---|---|---|
+| [MALerLab/ossq-omr](https://github.com/MALerLab/ossq-omr) | the OSSQ dataset — MuseScore/MusicXML annotation sources and their revision history; bulk derived artifacts distributed via Zenodo and Hugging Face | CC0 1.0 (data) |
+| [MALerLab/omr-data-preprocessor](https://github.com/MALerLab/omr-data-preprocessor) | the preprocessing pipeline that builds every derived symbolic format from the dataset sources | MIT |
+| [MALerLab/sqomr](https://github.com/MALerLab/sqomr) | model training and evaluation experiments | MIT |
+| [MALerLab/lmxe](https://github.com/MALerLab/lmxe) | the LMXE symbolic format library (derived from [OMR-Research/lmx](https://github.com/OMR-Research/lmx), © 2024 Jiří Mayer) | MIT |
 
-Also relevant: the [LEGATO](https://github.com/guang-yng/legato) baseline (`guang-yng/legato` @ `179c228`, MIT, [arXiv:2506.19065](https://arxiv.org/abs/2506.19065)) is included as a submodule inside `sqomr`; its comparative-study history lives on `sqomr` branch `ossq-v2.4.0-legato`.
+Also relevant: the [LEGATO](https://github.com/guang-yng/legato) baseline (MIT, [arXiv:2506.19065](https://arxiv.org/abs/2506.19065)) is included as a submodule inside `sqomr` and is used as the benchmark baseline.
 
 ## How the pieces fit together
 
@@ -90,16 +90,16 @@ If you also want the full, auditable per-score annotation history (not just the 
 
 1. Clone `sqomr` **recursively** (it includes the LEGATO baseline as a submodule):
    ```bash
-   git clone --recursive -b omr-dev https://github.com/MALerLab/sqomr.git
+   git clone --recursive https://github.com/MALerLab/sqomr.git
    ```
 2. Obtain the dataset via Zenodo/Hugging Face (see (a) above).
 3. Follow the training/evaluation instructions in the [`sqomr` README](https://github.com/MALerLab/sqomr#readme) — command-level details live there rather than being duplicated in this umbrella README.
 
 ### (c) I want to rebuild the dataset from source
 
-1. Clone [ossq-omr](https://github.com/MALerLab/ossq-omr) (branch `ossq-v2.4.0`) to get the raw MuseScore annotation history.
-2. Clone [omr-data-preprocessor](https://github.com/MALerLab/omr-data-preprocessor) (branch `ossq-v2.4.0`) and follow its pipeline steps to convert MuseScore → MusicXML → LMXE/PLMXE/RLMXE/KRN/EKRN/ABC/EABC, then align, segment, and render.
-3. `omrdp` depends on [lmxe](https://github.com/MALerLab/lmxe) (branch `v0.2.0`) for the LMXE format; install/reference it as instructed in the `omrdp` README.
+1. Clone [ossq-omr](https://github.com/MALerLab/ossq-omr) to get the raw MuseScore annotation history.
+2. Clone [omr-data-preprocessor](https://github.com/MALerLab/omr-data-preprocessor) and follow its pipeline steps to convert MuseScore → MusicXML → LMXE/PLMXE/RLMXE/KRN/EKRN/ABC/EABC, then align, segment, and render.
+3. `omrdp` depends on [lmxe](https://github.com/MALerLab/lmxe) for the LMXE format; install/reference it as instructed in the `omrdp` README.
 
 ## Dataset at a glance
 
@@ -113,8 +113,6 @@ OSSQ (Open Score String Quartets) consists of string quartet movements with:
 - <!-- TODO: number of scanned vs. synthetic images -->
 - <!-- TODO: train/val/test split sizes -->
 
-**v2.4.0 vs. v2.4.1:** OSSQ v2.4.1 exists only as a **derived build**, not as its own git branch or tag — the dataset repo ref for this release remains branch `ossq-v2.4.0`. v2.4.1 is produced by running the `omrdp` pipeline (commits `07d1732` "add: lmxe to lmxe variants (plmxe, rlmxe)" and `3c088a8` "fix: ossq_excluded_segments stats for ossq v2.4.1") against that `ossq-v2.4.0` branch. The v2.4.1 build adds 24,546 PLMXE and 122,718 RLMXE files on top of v2.4.0 and changes nothing else.
-
 ## Benchmark at a glance
 
 Architectures evaluated:
@@ -127,19 +125,6 @@ Architectures evaluated:
 Evaluation metric: **OMR-NED** (OMR Normalized Edit Distance).
 
 <!-- TODO: result tables — withheld until the paper is final. Do not fill in numbers until they are confirmed. -->
-
-## Repository versions
-
-This release pins each component repo to the following branch-level refs:
-
-| Repo | Release ref |
-|---|---|
-| ossq-omr | branch `ossq-v2.4.0` (dataset build v2.4.1) |
-| omr-data-preprocessor | branch `ossq-v2.4.0` |
-| sqomr | branch `omr-dev` |
-| lmxe | branch `v0.2.0` |
-
-> Note: these are **branch-level** references, not commit pins. A future tagged release of this umbrella repo will pin exact commits (and add git submodules for the component repos) so the release is fully reproducible byte-for-byte.
 
 ## License summary
 
