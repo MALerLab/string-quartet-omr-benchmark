@@ -115,7 +115,7 @@ Architectures evaluated:
 - **SMT**
 - **Zeus**
 - Hybrid **smt-zeus** and **zeus-smt** encoder-decoder combinations
-- **LEGATO** baseline ([arXiv:2506.19065](https://arxiv.org/abs/2506.19065))
+- **LEGATO** baseline
 
 Evaluation metric: **OMR-NED** (OMR Normalized Edit Distance).
 
