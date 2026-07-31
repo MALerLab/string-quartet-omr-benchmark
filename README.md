@@ -105,10 +105,11 @@ OSSQ-OMR consists of string quartet movements with:
 - Both **synthetic (rendered)** and **scanned** score images.
 - Scores **segmented** both **systemwise** and **partwise**.
 - Symbolic transcription targets in several families: **LMXE** (LMXE / PLMXE part-by-part / RLMXE reduced), **KRN** (KRN / EKRN), and **ABC** (ABC / EABC).
-- <!-- TODO: number of pieces/movements -->
-- <!-- TODO: number of pages / systems / measures -->
-- <!-- TODO: number of scanned vs. synthetic images -->
-- <!-- TODO: train/val/test split sizes -->
+- **116 string quartet works**, encoded as 122 MuseScore files (two multi-movement works are split by movement), published between 1773 and 1994.
+- **24,544 system images** and **98,172 staff (part) images**: 13,240 synthetic / 11,304 scanned at the system level, and 52,960 synthetic / 45,212 scanned at the staff level.
+- Source types across the corpus: **93 full scores, 17 part-books and 6 manuscripts**, spanning 32 publishers; the scanned track covers the 93 full scores.
+- Splits are drawn at the **score level** to prevent cross-split leakage, as **four random splits** with mutually exclusive test sets.
+<!-- TODO: composer count — paper says 40, dataset repo metadata says 47; confirm before publishing -->
 
 ## Benchmark at a glance
 
