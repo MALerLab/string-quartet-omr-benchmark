@@ -121,6 +121,17 @@ Evaluation metric: **OMR-NED** (OMR Normalized Edit Distance).
 
 <!-- TODO: result tables — withheld until the paper is final. Do not fill in numbers until they are confirmed. -->
 
+## Repository versions
+
+The release state of each component repository, pinned for future reference. Each commit is the head of that repository's default branch at the time of release.
+
+| Repository | Branch | Commit |
+|---|---|---|
+| [ossq-omr](https://github.com/MALerLab/ossq-omr) | `omr-dev` | [`7a17e45`](https://github.com/MALerLab/ossq-omr/commit/7a17e45cddc0b7064fc3a179b62caeb57595e993) |
+| [omr-data-preprocessor](https://github.com/MALerLab/omr-data-preprocessor) | `main` | [`bdea0d1`](https://github.com/MALerLab/omr-data-preprocessor/commit/bdea0d1829c9db84480ebd2e0385f6f5fe324274) |
+| [sqomr](https://github.com/MALerLab/sqomr) | `main` | [`4926e69`](https://github.com/MALerLab/sqomr/commit/4926e6988e5389cacc7e4989939b5e0c49df5e34) |
+| [lmxe](https://github.com/MALerLab/lmxe) | `main` | [`7eed5c9`](https://github.com/MALerLab/lmxe/commit/7eed5c97fc85d95185d0c100c2c2fa1ad3ff5fb1) |
+
 ## Citation
 
 If you use this benchmark, please cite:
