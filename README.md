@@ -104,7 +104,7 @@ OSSQ-OMR consists of string quartet movements with:
 
 - Both **synthetic (rendered)** and **scanned** score images.
 - Scores **segmented** both **systemwise** and **partwise**.
-- Symbolic transcription targets in several families: **LMXE** (LMXE / PLMXE parametrized / RLMXE relative), **KRN** (KRN / EKRN), and **ABC** (ABC / EABC).
+- Symbolic transcription targets in several families: **LMXE** (LMXE / PLMXE part-by-part / RLMXE reduced), **KRN** (KRN / EKRN), and **ABC** (ABC / EABC).
 - <!-- TODO: number of pieces/movements -->
 - <!-- TODO: number of pages / systems / measures -->
 - <!-- TODO: number of scanned vs. synthetic images -->
@@ -136,6 +136,8 @@ Evaluation metric: **OMR-NED** (OMR Normalized Edit Distance).
 
 ## Citation
 
+If you use this benchmark, please cite:
+
 ```bibtex
 @inproceedings{Kim2026sqomrbench,
     title     = {A Dataset and Benchmark for Optical Music Recognition of String Quartet Scores},
@@ -145,28 +147,64 @@ Evaluation metric: **OMR-NED** (OMR Normalized Edit Distance).
 }
 ```
 
-LEGATO baseline:
+Depending on which components you use, please also cite:
 
-```bibtex
-@inproceedings{yang2026legato,
-      title={LEGATO: Large-scale End-to-end Generalizable Approach to Typeset OMR},
-      author={Guang Yang and Victoria Ebert and Nazif Tamer and Brian Siyuan Zheng and Luiza Pozzobon and Noah A. Smith},
-      year={2026},
-      booktitle={International Conference on Learning Representations (ICLR)},
-      url={https://arxiv.org/abs/2506.19065},
-}
-```
-
-Upstream LMX format (ICDAR 2024):
+**If you use LMXE (the LMX linearizer/format, see `modules/lmxe`), the PyTorch implementation of the Zeus model, or the Zeus baseline numbers**, please cite:
 
 ```bibtex
 @inproceedings{mayer2024lmx,
-  author    = {Mayer, Ji{\v{r}}{\'\i} and Straka, Milan and Haji{\v{c}} jr., Jan and Pecina, Pavel},
-  title     = {Practical End-to-End Optical Music Recognition for Pianoform Music},
-  booktitle = {18th International Conference on Document Analysis and Recognition (ICDAR 2024)},
-  year      = {2024},
-  pages     = {55--73},
-  doi       = {10.1007/978-3-031-70552-6_4},
+    title     = {Practical End-to-End Optical Music Recognition for Pianoform Music},
+    author    = {Mayer, Ji{\v{r}}{\'\i} and Straka, Milan and Haji{\v{c}} jr., Jan and Pecina, Pavel},
+    year      = 2024,
+    booktitle = {18th International Conference on Document Analysis and Recognition (ICDAR 2024)},
+    pages     = {55--73},
+    doi       = {10.1007/978-3-031-70552-6_4},
+}
+```
+
+**If you use the OSSQ-OMR dataset**, please also cite the OpenScore String Quartets corpus it is built from:
+
+```bibtex
+@inproceedings{gotham_openscore_2023,
+    title     = {The “{OpenScore} {String} {Quartet}” {Corpus}},
+    author    = {Mark R. H. Gotham and Maureen Redbond and Bruno Bower and Peter Jonas},
+    year      = 2023,
+    booktitle = {Proceedings of the 10th {International} {Conference} on {Digital} {Libraries} for {Musicology}},
+    pages     = {49--57},
+    publisher = {ACM},
+    address   = {Milan Italy},
+    copyright = {All rights reserved},
+    isbn      = {9798400708336},
+    language  = {en},
+    urldate   = {2023-11-16},
+    month     = nov,
+    doi       = {10.1145/3625135.3625155},
+    url       = {https://dl.acm.org/doi/10.1145/3625135.3625155},
+}
+```
+
+**If you use the SMT baseline numbers**, please cite:
+
+```bibtex
+@inproceedings{riosvila2024smt,
+    title     = {Sheet Music Transformer: End-To-End Optical Music Recognition Beyond Monophonic Transcription},
+    author    = {Ríos-Vila, Antonio and Calvo-Zaragoza, Jorge and Paquet, Thierry},
+    year      = 2024,
+    booktitle = {18th International Conference on Document Analysis and Recognition (ICDAR 2024)},
+    pages     = {20--37},
+    doi       = {10.1007/978-3-031-70552-6_2},
+}
+```
+
+**If you use the LEGATO baseline evaluated in this benchmark (submodule in `sqomr`, see [Benchmark at a glance](#benchmark-at-a-glance)) or its baseline numbers**, please also cite:
+
+```bibtex
+@inproceedings{yang2026legato,
+    title     = {LEGATO: Large-scale End-to-end Generalizable Approach to Typeset OMR},
+    author    = {Guang Yang and Victoria Ebert and Nazif Tamer and Brian Siyuan Zheng and Luiza Pozzobon and Noah A. Smith},
+    year      = 2026,
+    booktitle = {International Conference on Learning Representations (ICLR)},
+    url       = {https://arxiv.org/abs/2506.19065},
 }
 ```
 
