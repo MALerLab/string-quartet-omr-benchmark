@@ -17,13 +17,13 @@ Dongmin Kim, Brian Liu, Jose J. Valero-Mas, Dasaem Jeong
 27th International Society for Music Information Retrieval Conference (ISMIR), 2026
 MALer Lab, Sogang University
 
-This release introduces **OSSQ** (Open Score String Quartets), a dataset of string quartet movement scores with paired synthetic and scanned images and multiple symbolic-music target formats, together with a benchmark suite that evaluates several optical music recognition (OMR) architectures — including a hybrid SMT/Zeus encoder-decoder family and the LEGATO baseline — on transcribing these scores, measured with the OMR-NED metric. This repository is the entry point that explains what was released and links out to the four component repositories that hold the actual code and data history.
+This release introduces **OSSQ-OMR**, a dataset of string quartet movement scores with paired synthetic and scanned images and multiple symbolic-music target formats, together with a benchmark suite that evaluates several optical music recognition (OMR) architectures — including a hybrid SMT/Zeus encoder-decoder family and the LEGATO baseline — on transcribing these scores, measured with the OMR-NED metric. This repository is the entry point that explains what was released and links out to the four component repositories that hold the actual code and data history.
 
 ## What's in this release
 
 | Repo | Role | License |
 |---|---|---|
-| [MALerLab/ossq-omr](https://github.com/MALerLab/ossq-omr) | the OSSQ dataset — MuseScore/MusicXML annotation sources and their revision history; bulk derived artifacts distributed via Zenodo and Hugging Face | CC0 1.0 (data) |
+| [MALerLab/ossq-omr](https://github.com/MALerLab/ossq-omr) | the OSSQ-OMR dataset — MuseScore/MusicXML annotation sources and their revision history; bulk derived artifacts distributed via Zenodo and Hugging Face | CC0 1.0 (data) |
 | [MALerLab/omr-data-preprocessor](https://github.com/MALerLab/omr-data-preprocessor) | the preprocessing pipeline that builds every derived symbolic format from the dataset sources | MIT |
 | [MALerLab/sqomr](https://github.com/MALerLab/sqomr) | model training and evaluation experiments | MIT |
 | [MALerLab/lmxe](https://github.com/MALerLab/lmxe) | the LMXE symbolic format library (derived from [OMR-Research/lmx](https://github.com/OMR-Research/lmx), © 2024 Jiří Mayer) | MIT |
@@ -33,7 +33,7 @@ This release introduces **OSSQ** (Open Score String Quartets), a dataset of stri
 ```mermaid
 flowchart LR
     subgraph Sources
-        A["ossq-omr\n(OSSQ dataset repo)\nMuseScore annotation history"]
+        A["ossq-omr\n(OSSQ-OMR dataset repo)\nMuseScore annotation history"]
     end
 
     subgraph Pipeline
@@ -100,7 +100,7 @@ If you also want the full, auditable per-score annotation history (not just the 
 
 ## Dataset at a glance
 
-OSSQ (Open Score String Quartets) consists of string quartet movements with:
+OSSQ-OMR consists of string quartet movements with:
 
 - Both **synthetic (rendered)** and **scanned** score images.
 - Scores **segmented** both **systemwise** and **partwise**.
@@ -176,4 +176,4 @@ Upstream LMX format (ICDAR 2024):
 
 - [OMR-Research/lmx](https://github.com/OMR-Research/lmx) — the LMX symbolic format that `lmxe` derives from, © 2024 Jiří Mayer.
 - [LEGATO](https://github.com/guang-yng/legato) — the baseline OMR model used for comparison in this benchmark.
-- MuseScore / OpenScore-style score sources that the OSSQ dataset's annotation history builds upon. <!-- TODO: specific source acknowledgements once finalized -->
+- MuseScore / OpenScore-style score sources that the OSSQ-OMR dataset's annotation history builds upon. <!-- TODO: specific source acknowledgements once finalized -->
