@@ -1,6 +1,4 @@
-# String Quartet OMR Benchmark
-
-> 🚧 **DRAFT** — This README is a work-in-progress umbrella page for a not-yet-published release. The paper links (PDF, arXiv), the Zenodo DOI and Hugging Face dataset links, and the benchmark result tables are still **placeholders** marked `<!-- TODO -->`. Do not cite or rely on anything here yet. A future tagged release of this umbrella repo will pin exact commits (and add git submodules for the component repos) so the release is fully reproducible byte-for-byte.
+# A Dataset and Benchmark for Optical Music Recognition of String Quartet Scores
 
 <!--
 TODO: badges -- uncomment once the paper PDF, arXiv, Zenodo, and Hugging Face links exist.
@@ -12,10 +10,11 @@ Left commented out (rather than removed) so they can be restored by just deletin
 [![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-TODO-yellow)](TODO: Hugging Face dataset URL)
 -->
 
-**A Dataset and Benchmark for Optical Music Recognition of String Quartet Scores**
-Dongmin Kim, Brian Liu, Jose J. Valero-Mas, Dasaem Jeong
-27th International Society for Music Information Retrieval Conference (ISMIR), 2026
-MALer Lab, Sogang University
+This is the **umbrella repository** for the paper:
+> **A Dataset and Benchmark for Optical Music Recognition of String Quartet Scores**
+> Dongmin Kim, Brian Liu, Jose J. Valero-Mas, Dasaem Jeong
+> MALer Lab, Sogang University
+> *Proceedings of the 27th International Society for Music Information Retrieval Conference (ISMIR), 2026*
 
 This release introduces **OSSQ-OMR**, a dataset of string quartet movement scores with paired synthetic and scanned images and multiple symbolic-music target formats, together with a benchmark suite that evaluates several optical music recognition (OMR) architectures — including a hybrid SMT/Zeus encoder-decoder family and the LEGATO baseline — on transcribing these scores, measured with the OMR-NED metric. This repository is the entry point that explains what was released and links out to the four component repositories that hold the actual code and data history.
 
