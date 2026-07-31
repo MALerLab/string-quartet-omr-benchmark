@@ -123,17 +123,6 @@ Evaluation metric: **OMR-NED** (OMR Normalized Edit Distance).
 
 <!-- TODO: result tables — withheld until the paper is final. Do not fill in numbers until they are confirmed. -->
 
-## License summary
-
-| Repo / component | License |
-|---|---|
-| ossq-omr (data) | CC0 1.0 |
-| omr-data-preprocessor | MIT |
-| sqomr | MIT |
-| lmxe | MIT |
-| LEGATO baseline (submodule in `sqomr`) | MIT |
-| — `abc2xml.py` within LEGATO | LGPL-3.0 |
-
 ## Citation
 
 If you use this benchmark, please cite:
@@ -208,8 +197,14 @@ Depending on which components you use, please also cite:
 }
 ```
 
-## Acknowledgements
 
-- [OMR-Research/lmx](https://github.com/OMR-Research/lmx) — the LMX symbolic format that `lmxe` derives from, © 2024 Jiří Mayer.
-- [LEGATO](https://github.com/guang-yng/legato) — the baseline OMR model used for comparison in this benchmark.
-- MuseScore / OpenScore-style score sources that the OSSQ-OMR dataset's annotation history builds upon. <!-- TODO: specific source acknowledgements once finalized -->
+## License summary
+
+| Repo / component | License |
+|---|---|
+| ossq-omr (data) | CC0 1.0 |
+| omr-data-preprocessor | MIT |
+| sqomr | MIT |
+| lmxe | MIT |
+| LEGATO baseline (submodule in `sqomr`) | MIT |
+| — `abc2xml.py` within LEGATO | LGPL-3.0 |
