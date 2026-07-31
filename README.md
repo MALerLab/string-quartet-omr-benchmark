@@ -1,6 +1,6 @@
 # String Quartet OMR Benchmark
 
-> 🚧 **DRAFT** — This README is a work-in-progress umbrella page for a not-yet-published release. All links (paper PDF, arXiv, Zenodo DOI, Hugging Face dataset), exact dataset counts, and every result number are **placeholders** marked `<!-- TODO -->` until the paper is finalized. Do not cite or rely on anything here yet. A future tagged release of this umbrella repo will pin exact commits (and add git submodules for the component repos) so the release is fully reproducible byte-for-byte.
+> 🚧 **DRAFT** — This README is a work-in-progress umbrella page for a not-yet-published release. The paper links (PDF, arXiv), the Zenodo DOI and Hugging Face dataset links, and the benchmark result tables are still **placeholders** marked `<!-- TODO -->`. Do not cite or rely on anything here yet. A future tagged release of this umbrella repo will pin exact commits (and add git submodules for the component repos) so the release is fully reproducible byte-for-byte.
 
 <!--
 TODO: badges -- uncomment once the paper PDF, arXiv, Zenodo, and Hugging Face links exist.
@@ -105,11 +105,10 @@ OSSQ-OMR consists of string quartet movements with:
 - Both **synthetic (rendered)** and **scanned** score images.
 - Scores **segmented** both **systemwise** and **partwise**.
 - Symbolic transcription targets in several families: **LMXE** (LMXE / PLMXE part-by-part / RLMXE reduced), **KRN** (KRN / EKRN), and **ABC** (ABC / EABC).
-- **116 string quartet works**, encoded as 122 MuseScore files (two multi-movement works are split by movement), published between 1773 and 1994.
+- **116 string quartet works** by **47 composers**, encoded as 122 MuseScore files (two multi-movement works are split by movement), published between 1773 and 1994.
 - **24,544 system images** and **98,172 staff (part) images**: 13,240 synthetic / 11,304 scanned at the system level, and 52,960 synthetic / 45,212 scanned at the staff level.
 - Source types across the corpus: **93 full scores, 17 part-books and 6 manuscripts**, spanning 32 publishers; the scanned track covers the 93 full scores.
 - Splits are drawn at the **score level** to prevent cross-split leakage, as **four random splits** with mutually exclusive test sets.
-<!-- TODO: composer count — paper says 40, dataset repo metadata says 47; confirm before publishing -->
 
 ## Benchmark at a glance
 
