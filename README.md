@@ -29,8 +29,6 @@ This release introduces **OSSQ** (Open Score String Quartets), a dataset of stri
 | [MALerLab/sqomr](https://github.com/MALerLab/sqomr) | model training and evaluation experiments | MIT |
 | [MALerLab/lmxe](https://github.com/MALerLab/lmxe) | the LMXE symbolic format library (derived from [OMR-Research/lmx](https://github.com/OMR-Research/lmx), © 2024 Jiří Mayer) | MIT |
 
-Also relevant: the [LEGATO](https://github.com/guang-yng/legato) baseline (MIT, [arXiv:2506.19065](https://arxiv.org/abs/2506.19065)) is included as a submodule inside `sqomr` and is used as the benchmark baseline.
-
 ## How the pieces fit together
 
 ```mermaid
