@@ -11,9 +11,8 @@ Left commented out (rather than removed) so they can be restored by just deletin
 -->
 
 This is the **umbrella repository** for the paper:
-> **A Dataset and Benchmark for Optical Music Recognition of String Quartet Scores**
-> Dongmin Kim, Brian Liu, Jose J. Valero-Mas, Dasaem Jeong
-> MALer Lab, Sogang University
+> **A Dataset and Benchmark for Optical Music Recognition of String Quartet Scores**<br>
+> Dongmin Kim, Brian Liu, Jose J. Valero-Mas, Dasaem Jeong<br>
 > *Proceedings of the 27th International Society for Music Information Retrieval Conference (ISMIR), 2026*
 
 This release introduces **OSSQ-OMR**, a dataset of string quartet movement scores with paired synthetic and scanned images and multiple symbolic-music target formats, together with a benchmark suite that evaluates several optical music recognition (OMR) architectures — including a hybrid SMT/Zeus encoder-decoder family and the LEGATO baseline — on transcribing these scores, measured with the OMR-NED metric. This repository is the entry point that explains what was released and links out to the four component repositories that hold the actual code and data history.
