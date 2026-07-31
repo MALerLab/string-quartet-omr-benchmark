@@ -24,7 +24,7 @@ This release introduces **OSSQ** (Open Score String Quartets), a dataset of stri
 
 | Repo | Role | Release ref | License |
 |---|---|---|---|
-| [MALerLab/open-score-string-quartets](https://github.com/MALerLab/open-score-string-quartets) | OSSQ dataset: auditable MuseScore annotation history in git; bulk derived artifacts distributed via Zenodo + Hugging Face | branch `ossq-v2.4.0` (dataset build v2.4.1) | CC0 1.0 (data) |
+| [MALerLab/ossq-omr](https://github.com/MALerLab/ossq-omr) | OSSQ dataset: auditable MuseScore annotation history in git; bulk derived artifacts distributed via Zenodo + Hugging Face | branch `ossq-v2.4.0` (dataset build v2.4.1) | CC0 1.0 (data) |
 | [MALerLab/omr-data-preprocessor](https://github.com/MALerLab/omr-data-preprocessor) | `omrdp` preprocessing pipeline: MuseScore → MusicXML → LMXE/PLMXE/RLMXE/KRN/EKRN/ABC/EABC, alignment, segmentation, rendering | branch `ossq-v2.4.0` | MIT |
 | [MALerLab/sqomr](https://github.com/MALerLab/sqomr) | Model training + evaluation experiments (the benchmark itself) | branch `omr-dev` | MIT |
 | [MALerLab/lmxe](https://github.com/MALerLab/lmxe) | LMXE symbolic format library (derived from [OMR-Research/lmx](https://github.com/OMR-Research/lmx), © 2024 Jiří Mayer) | branch `v0.2.0` | MIT |
@@ -36,7 +36,7 @@ Also relevant: the [LEGATO](https://github.com/guang-yng/legato) baseline (`guan
 ```mermaid
 flowchart LR
     subgraph Sources
-        A["open-score-string-quartets\n(OSSQ dataset repo)\nMuseScore annotation history"]
+        A["ossq-omr\n(OSSQ dataset repo)\nMuseScore annotation history"]
     end
 
     subgraph Pipeline
@@ -84,7 +84,7 @@ Download the pre-built dataset from Zenodo (versioned, DOI'd) or Hugging Face (c
 - Zenodo: <!-- TODO: Zenodo DOI URL --> *(not yet published)*
 - Hugging Face: <!-- TODO: Hugging Face dataset URL --> *(not yet published)*
 
-If you also want the full, auditable per-score annotation history (not just the bulk export), see [open-score-string-quartets](https://github.com/MALerLab/open-score-string-quartets).
+If you also want the full, auditable per-score annotation history (not just the bulk export), see [ossq-omr](https://github.com/MALerLab/ossq-omr).
 
 ### (b) I want to reproduce the benchmark
 
@@ -97,7 +97,7 @@ If you also want the full, auditable per-score annotation history (not just the 
 
 ### (c) I want to rebuild the dataset from source
 
-1. Clone [open-score-string-quartets](https://github.com/MALerLab/open-score-string-quartets) (branch `ossq-v2.4.0`) to get the raw MuseScore annotation history.
+1. Clone [ossq-omr](https://github.com/MALerLab/ossq-omr) (branch `ossq-v2.4.0`) to get the raw MuseScore annotation history.
 2. Clone [omr-data-preprocessor](https://github.com/MALerLab/omr-data-preprocessor) (branch `ossq-v2.4.0`) and follow its pipeline steps to convert MuseScore → MusicXML → LMXE/PLMXE/RLMXE/KRN/EKRN/ABC/EABC, then align, segment, and render.
 3. `omrdp` depends on [lmxe](https://github.com/MALerLab/lmxe) (branch `v0.2.0`) for the LMXE format; install/reference it as instructed in the `omrdp` README.
 
@@ -134,7 +134,7 @@ This release pins each component repo to the following branch-level refs:
 
 | Repo | Release ref |
 |---|---|
-| open-score-string-quartets | branch `ossq-v2.4.0` (dataset build v2.4.1) |
+| ossq-omr | branch `ossq-v2.4.0` (dataset build v2.4.1) |
 | omr-data-preprocessor | branch `ossq-v2.4.0` |
 | sqomr | branch `omr-dev` |
 | lmxe | branch `v0.2.0` |
@@ -145,7 +145,7 @@ This release pins each component repo to the following branch-level refs:
 
 | Repo / component | License |
 |---|---|
-| open-score-string-quartets (data) | CC0 1.0 |
+| ossq-omr (data) | CC0 1.0 |
 | omr-data-preprocessor | MIT |
 | sqomr | MIT |
 | lmxe | MIT |
