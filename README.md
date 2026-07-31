@@ -148,13 +148,11 @@ Evaluation metric: **OMR-NED** (OMR Normalized Edit Distance).
 LEGATO baseline:
 
 ```bibtex
-@misc{yang2025legatolargescaleendtoendgeneralizable,
+@inproceedings{yang2026legato,
       title={LEGATO: Large-scale End-to-end Generalizable Approach to Typeset OMR},
       author={Guang Yang and Victoria Ebert and Nazif Tamer and Brian Siyuan Zheng and Luiza Pozzobon and Noah A. Smith},
-      year={2025},
-      eprint={2506.19065},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
+      year={2026},
+      booktitle={International Conference on Learning Representations (ICLR)},
       url={https://arxiv.org/abs/2506.19065},
 }
 ```
