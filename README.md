@@ -77,7 +77,7 @@ Pick the path that matches what you want to do.
 Download the pre-built dataset from Zenodo (versioned, DOI'd) or Hugging Face (convenient for streaming/`datasets` loading):
 
 - Zenodo: <!-- TODO: Zenodo DOI URL --> *(not yet published)*
-- Hugging Face: <!-- TODO: Hugging Face dataset URL --> *(not yet published)*
+- Hugging Face: [MALer-Lab/ossq-omr](https://huggingface.co/datasets/MALer-Lab/ossq-omr)
 
 If you also want the full, auditable per-score annotation history (not just the bulk export), see [ossq-omr](https://github.com/MALerLab/ossq-omr).
 
